@@ -19,3 +19,5 @@ skills-lock.json
 !.claude/
 .claude/*
 !.claude/settings.json
+.agents/.skill-packs-state/
+.claude/skills/
