@@ -10,3 +10,14 @@ ref/*.jpg
 ref/*.webp
 ref/*.mp4
 screenshots/raw/
+
+# Skill packs fetched at session start (not committed)
+.agents/skills/
+.agents/.skill-packs-stamp
+skills-lock.json
+# allow the shared Claude Code settings file (skill-pack marketplaces)
+!.claude/
+.claude/*
+!.claude/settings.json
+.agents/.skill-packs-state/
+.claude/skills/
